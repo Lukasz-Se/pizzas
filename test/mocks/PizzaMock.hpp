@@ -1,5 +1,5 @@
 #include "../../src/Pizza.hpp"
-#include "../../src/TimerInterface.hpp
+#include "../../src/TimerInterface.hpp"
 #include "gmock/gmock.h"
 
 struct PizzaDummy : public Pizza
